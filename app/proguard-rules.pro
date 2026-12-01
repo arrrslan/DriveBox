@@ -1,0 +1,7 @@
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep class com.arslan.drivebox.data.drive.** { *; }
+-keep class com.arslan.drivebox.data.tmdb.** { *; }
+-keep class dev.jdtech.mpv.** { *; }
+-keep class org.jellyfin.media3.** { *; }
+-dontwarn dev.jdtech.mpv.**
+-dontwarn org.jellyfin.media3.**
